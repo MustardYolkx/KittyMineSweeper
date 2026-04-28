@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5825e3786ef5784cae752ec41493dec, type: 3}
+  m_Name: Classic
+  m_EditorClassIdentifier: 
+  coveredSprite: {fileID: 26254641, guid: e51f5631437c51345a3c9bbf7bea675b, type: 3}
+  revealedSprite: {fileID: -1576609834, guid: e51f5631437c51345a3c9bbf7bea675b, type: 3}
+  flagSprite: {fileID: -1059632856, guid: e51f5631437c51345a3c9bbf7bea675b, type: 3}
+  mineSprite: {fileID: -651472055, guid: e51f5631437c51345a3c9bbf7bea675b, type: 3}
+  pressedSprite: {fileID: 780708015, guid: e51f5631437c51345a3c9bbf7bea675b, type: 3}
+  numberSprites:
+  - {fileID: -1106410014, guid: e51f5631437c51345a3c9bbf7bea675b, type: 3}
+  - {fileID: -1827207639, guid: e51f5631437c51345a3c9bbf7bea675b, type: 3}
+  - {fileID: 894887507, guid: e51f5631437c51345a3c9bbf7bea675b, type: 3}
+  - {fileID: -891568029, guid: e51f5631437c51345a3c9bbf7bea675b, type: 3}
+  - {fileID: 11821568, guid: e51f5631437c51345a3c9bbf7bea675b, type: 3}
+  - {fileID: -1640171605, guid: e51f5631437c51345a3c9bbf7bea675b, type: 3}
+  - {fileID: 850814401, guid: e51f5631437c51345a3c9bbf7bea675b, type: 3}
+  - {fileID: 273768951, guid: e51f5631437c51345a3c9bbf7bea675b, type: 3}
+  wrongFlagSprite: {fileID: 0}
+  revealedMineSprite: {fileID: 0}

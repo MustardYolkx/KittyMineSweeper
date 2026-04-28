@@ -1,0 +1,8 @@
+skeleton2.png
+size:1694,848
+filter:Linear,Linear
+pma:true
+UV素材格圆形
+bounds:2,2,844,844
+白色圆
+bounds:848,2,844,844
